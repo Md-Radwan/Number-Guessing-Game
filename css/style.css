@@ -1,0 +1,171 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-color: #B8CFCE;
+}
+.container{
+    width: 600px;
+    height: 400px;
+    margin: auto;
+    margin-top: 200px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px 2px;
+    background-color: #7F8CAA;
+}
+
+.firstHeading{
+    text-align: center;
+    padding-top: 45px;
+    font-size: 42px;
+}
+
+
+.firstInput{
+   display: block;
+   margin: auto;
+   margin-top: 60px;
+   padding: 10px 0px;
+   font-size: 26px;
+   border-radius: 10px;
+}
+
+.firstBtn{
+    display: block;
+    margin: auto;
+    margin-top: 30px;
+    padding: 12px 40px;
+    font-size: 22px;
+    border-radius: 10px;
+    background-color: #A7C1A8;
+}
+
+.secondHeading{
+    text-align: center;
+    padding-top: 45px;
+    font-size: 42px;
+}
+
+
+.secondInput{
+   display: block;
+   margin: auto;
+   margin-top: 60px;
+   padding: 10px 0px;
+   font-size: 26px;
+   border-radius: 10px;
+}
+
+.secondBtn{
+    display: block;
+    margin: auto;
+    margin-top: 30px;
+    padding: 12px 40px;
+    font-size: 22px;
+    border-radius: 10px;
+    background-color: #A7C1A8;
+}
+
+.thirdHeading{
+    text-align: center;
+    padding-top: 45px;
+    font-size: 42px;
+}
+
+
+.thirdInput{
+   display: block;
+   margin: auto;
+   margin-top: 13px;
+   padding: 10px 0px;
+   font-size: 26px;
+   border-radius: 10px;
+}
+
+.thirdBtn{
+    display: block;
+    margin: auto;
+    margin-top: 30px;
+    padding: 12px 40px;
+    font-size: 22px;
+    border-radius: 10px;
+    background-color: #A7C1A8;
+}
+
+.secondUi{
+    display: none;
+}
+
+.thirdUi{
+    display: none;
+}
+
+.firstError{
+    text-align: center;
+    color: rgb(128, 15, 15);
+    margin-top: 30px;
+}
+.secondError{
+    text-align: center;
+    color: rgb(128, 15, 15);
+    margin-top: 30px;
+}
+.thirdError{
+    text-align: center;
+    color: rgb(128, 15, 15);
+    margin-top: 30px;
+}
+
+.fourUi{
+    width: 600px;
+    height: 400px;
+    margin: auto;
+    margin-top: 200px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px 2px;
+    background-color: #7F8CAA;
+    position: relative;
+    display: none;
+}
+
+.imageOne{
+    width: 300px;
+    margin: auto;
+    border-radius: 50%;
+    position: absolute;
+    top: 50px;
+    left: 150px;
+}
+
+.fiveUi{
+    width: 600px;
+    height: 400px;
+    margin: auto;
+    margin-top: 200px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px 2px;
+    background-color: #7F8CAA;
+    position: relative;
+    display: none;
+}
+
+.imageTwo{
+    width: 300px;
+    margin: auto;
+    border-radius: 50%;
+    position: absolute;
+    top: 50px;
+    left: 150px;
+}
+
+.fiveHeading{
+    text-align: center;
+}
+
+.chances{
+    text-align: center;
+    margin-top: 26px;
+}
